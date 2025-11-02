@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description"
+        content="Poland Visa Assistance — Private visa assistance, bookings, document support and application tracking. Not affiliated with the Embassy of Poland." />
+    <title>Poland Visa Assistance — Islamabad</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE0p7FsKxHqF0z6GfF0QK5H3wzJkz+M7r6tY5A1z+MT+3kJig=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="crest" aria-hidden="true">PVA</div>
+                <div>
+                    <a href="#home" class="brand-title">Poland Visa Assistance</a>
+                    <div class="brand-sub">PVA — Your Destination, Our Responsibility</div>
+                </div>
+            </div>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Visa Services</a></li>
+                    <li><a href="#appointment">Book Appointment</a></li>
+                    <li><a href="#track">Track Application</a></li>
+                    <li><a href="#faqs">FAQs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- hamburger for mobile -->
+            <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+            <div class="header-actions">
+                <button class="btn btn-ghost" id="signin-btn">Sign In</button>
+                <button class="btn btn-primary" id="book-cta">Book Appointment</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-left">
+                    <h1 class="hero-title">Fast, reliable Poland visa support in Islamabad</h1>
+                    <p class="hero-sub">Document checks • Appointment booking • Interview guidance • Track applications
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#appointment" class="btn btn-cta">Book Appointment</a>
+                        <a href="#services" class="btn btn-outline">See Services</a>
+                    </div>
+
+                    <ul class="trust-list">
+                        <li>✔ Clear process & support</li>
+                        <li>✔ Secure handling of documents</li>
+                        <li>✔ WhatsApp & phone support</li>
+                    </ul>
+                </div>
+
+                <div class="hero-right" role="img" aria-label="Poland landmarks image"
+                    style="background-image:url('Images/Poland-embassy.jpg')"></div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="section container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-sub">We help applicants at every step — from document review to visa tracking.</p>
+
+            <div class="cards">
+                <article class="card" data-animate>
+                    <img class="card-icon" src="Images/download.jpg" alt="Visa">
+                    <h3>Visa Services</h3>
+                    <p>Document checklists, form help, and personalized eligibility review to increase acceptance
+                        chances.</p>
+                    <a class="read-more" href="#services">Read More →</a>
+                </article>
+
+                <article class="card" data-animate>
+                    <img class="card-icon" src="Images/download (1).jpg" alt="Appointment">
+                    <h3>Book an Appointment</h3>
+                    <p>We help schedule appointments and guide you through the submission process—fast and simple.</p>
+                    <a class="read-more" href="#appointment">Book Now →</a>
+                </article>
+
+                <article class="card" data-animate>
+                    <img class="card-icon" src="Images/visa-services.webp" alt="Track">
+                    <h3>Track Your Application</h3>
+                    <p>Get timely updates and track progress using our simple tracking tool.</p>
+                    <a class="read-more" href="#track">Track Now →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- APPOINTMENT -->
+        <section id="appointment" class="section container appointment">
+            <div class="appointment-left" data-animate>
+                <h2>Book an Appointment</h2>
+                <p>Quick booking flow. Need immediate help? Call or WhatsApp us directly.</p>
+
+                <ul class="appt-features">
+                    <li>✔ Phone & WhatsApp support</li>
+                    <li>✔ Priority booking (paid option)</li>
+                    <li>✔ Document pre-check</li>
+                </ul>
+
+                <div class="appointment-actions">
+                    <a href="tel:+923483484642" class="btn btn-ghost">Contact for Price</a>
+                    <a href="#appointment" class="btn btn-primary" id="start-booking">Start Booking</a>
+                </div>
+            </div>
+
+            <div class="appointment-right" data-animate>
+                <form id="booking-form" class="form-card" aria-label="Appointment booking form">
+                    <h3>Quick Booking</h3>
+                    <input id="bname" name="bname" required placeholder="Full name">
+                    <input id="bemail" name="bemail" type="email" required placeholder="Email">
+                    <input id="bphone" name="bphone" required placeholder="Phone (WhatsApp preferred)">
+                    <select id="btype" name="btype" required>
+                        <option value="">Select visa type</option>
+                        <option>Tourist</option>
+                        <option>Student</option>
+                        <option>Work</option>
+                    </select>
+                    <textarea id="bnotes" name="bnotes" placeholder="Short message or questions (optional)"></textarea>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Request Appointment</button>
+                        <button type="button" class="btn btn-outline" id="call-now">Call Now</button>
+                    </div>
+
+                    <p id="booking-msg" class="form-msg" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- TRACK -->
+        <section id="track" class="section container">
+            <h2 class="section-title">Track Your Application</h2>
+            <p class="section-sub">Enter your tracking ID to view a quick status (demo).</p>
+
+            <div class="track-wrap" data-animate>
+                <input id="track-id" placeholder="Enter tracking ID (e.g. TRK12345)">
+                <button class="btn btn-primary" id="track-btn">Track</button>
+                <p id="track-result" class="form-msg" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faqs" class="section container">
+            <h2 class="section-title">FAQs</h2>
+            <div class="faq-grid" data-animate>
+                <details>
+                    <summary>How long does the visa process take?</summary>
+                    <p>Processing time varies. Typical short-stay visas process within 2–4 weeks depending on season and
+                        document completeness.</p>
+                </details>
+                <details>
+                    <summary>How do I pay service fees?</summary>
+                    <p>Contact us for price estimation. We accept local transfer and mobile wallets.</p>
+                </details>
+                <details>
+                    <summary>Is this the official embassy website?</summary>
+                    <p>No. This is a private visa assistance service. For official embassy info, refer to embassy sites.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section container contact-section">
+            <div class="contact-grid" data-animate>
+                <div class="contact-info">
+                    <h3>Contact & Office</h3>
+                    <p>Street 24, G-5/4, Diplomatic Enclave II, Islamabad</p>
+                    <p>Phone: <a href="tel:+923483484642">0348 3484642</a></p>
+                    <p>Email: <a href="mailto:polandembassy909@gmail.com">polandembassy909@gmail.com</a></p>
+
+                    <div class="contact-actions">
+                        <a class="btn btn-ghost" href="tel:+923483484642">Call Now</a>
+                        <a class="btn btn-ws" href="https://wa.me/923483484642" target="_blank"
+                            rel="noopener">WhatsApp</a>
+                    </div>
+
+                    <iframe class="map"
+                        src="https://maps.google.com/maps?q=Islamabad&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy" title="Location"></iframe>
+                </div>
+
+                <div class="contact-form form-card">
+                    <h3>Send us a message</h3>
+                    <form id="contact-form">
+                        <input id="cname" name="from_name" required placeholder="Full name">
+                        <input id="cemail" name="reply_to" type="email" required placeholder="Email address">
+                        <input id="cphone" name="phone" placeholder="Phone (optional)">
+                        <textarea id="cmessage" name="message" required placeholder="Your message"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p id="contact-msg" class="form-msg" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Poland Visa Assistance</strong>
+                <div class="small">Street 24, G-5/4 — Private visa assistance service</div>
+                <div class="disclaimer">This is a private visa assistance platform and not affiliated with the Polish
+                    Embassy.</div>
+            </div>
+            <div class="small">© <span id="year"></span> Designed by PVA- Poland Visa Assistance</div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp / Call CTA -->
+    <div class="floating-cta" aria-hidden="false">
+        <a href="https://wa.me/923483484642" target="_blank" rel="noopener" title="WhatsApp"><i
+                class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a class="call" href="tel:+923483484642" title="Call now"><i class="fa-solid fa-phone"></i> Call</a>
+    </div>
+
+    <!-- Sign-in / Register Modal (uses existing markup) -->
+    <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-panel" role="document">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <h3 id="modal-title">Sign In / Register</h3>
+
+            <div class="auth-tabs">
+                <button class="tab active" data-tab="signin">Sign In</button>
+                <button class="tab" data-tab="register">Register</button>
+            </div>
+
+            <div id="signin" class="auth-panel">
+                <form id="signin-form">
+                    <input id="si-email" type="email" required placeholder="Email">
+                    <input id="si-password" type="password" required placeholder="Password">
+                    <button type="submit" class="btn btn-primary">Sign In</button>
+                    <p id="si-msg" class="form-msg"></p>
+                </form>
+            </div>
+
+            <div id="register" class="auth-panel hidden">
+                <form id="register-form">
+                    <input id="r-name" required placeholder="Full name">
+                    <input id="r-email" type="email" required placeholder="Email">
+                    <input id="r-password" type="password" required placeholder="Password">
+                    <button type="submit" class="btn btn-primary">Create Account</button>
+                    <p id="r-msg" class="form-msg"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- EmailJS SDK (v4) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
